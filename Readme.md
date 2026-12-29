@@ -7,6 +7,8 @@
 ![Control](https://img.shields.io/badge/control-PictureBox-6A737D)
 ![Dependencies](https://img.shields.io/badge/NuGet%20dependencies-none-brightgreen)
 
+<img width="681" height="306" alt="SpriteSheetControls" src="https://github.com/user-attachments/assets/ce279215-cc78-42c6-913c-cf04d717eb8e" />
+
 [English](#english) | [فارسی](#persian)
 
 <a id="english"></a>
